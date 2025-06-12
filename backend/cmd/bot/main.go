@@ -42,7 +42,7 @@ func main() {
 	// ------------------------------------------------------------
 	// канал цен и инициализация клиентов
 	// ------------------------------------------------------------
-	priceUpdates := make(chan exchange.PriceUpdate, 2_000)
+	priceUpdates := make(chan exchange.PriceUpdate, 3_000)
 
 	var clients []exchange.ExchangeClient
 	var mexcMgr *mexc.Manager

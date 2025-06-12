@@ -61,18 +61,27 @@ type TransactionData struct {
 func (c *GeckoClient) StartPriceStream(out chan<- exchange.PriceUpdate) error {
 	log.Println("[Gecko] Connecting to GeckoTerminal…")
 
-	const apiURL = "https://api.geckoterminal.com/api/v2/networks/solana/dexes/raydium/pools?include=base_token&page=10"
+	const baseURL = "https://api.geckoterminal.com/api/v2/networks/solana/dexes/raydium/pools?include=base_token&page="
 
-	ticker := time.NewTicker(2 * time.Second)
+	ticker := time.NewTicker(3000 * time.Millisecond) // 3 секунды
 	defer ticker.Stop()
+
+	currentPage := 1
+	const maxPages = 10
 
 	for {
 		select {
 		case <-ticker.C:
+			apiURL := fmt.Sprintf("%s%d", baseURL, currentPage)
+
 			if err := c.fetchAndSendPrices(apiURL, out); err != nil {
-				fmt.Printf("Ошибка при получении данных: %v\n", err)
-				// Продолжаем работу даже при ошибках
-				continue
+				fmt.Printf("Ошибка при получении данных со страницы %d: %v\n", currentPage, err)
+			}
+
+			// Переходим к следующей странице (циклически)
+			currentPage++
+			if currentPage > maxPages {
+				currentPage = 1
 			}
 		}
 	}
