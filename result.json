@@ -1,0 +1,290 @@
+[
+  {
+    "name": "SOL",
+    "symbol": {
+      "mexc": "SOL_USDT",
+      "solana": "solana",
+      "bitget": "SOLUSDT_UMCBL"
+    }
+  },
+  {
+    "name": "RAY",
+    "symbol": {
+      "mexc": "RAY_USDT",
+      "solana": "raydium",
+      "bitget": "RAYUSDT_UMCBL"
+    }
+  },
+  {
+    "name": "FIDA",
+    "symbol": {
+      "mexc": "FIDA_USDT",
+      "solana": "bonfida",
+      "bitget": "FIDAUSDT_UMCBL"
+    }
+  },
+  {
+    "name": "ORCA",
+    "symbol": {
+      "mexc": "ORCA_USDT",
+      "solana": "orca",
+      "bitget": "ORCAUSDT_UMCBL"
+    }
+  },
+  {
+    "name": "GST",
+    "symbol": {
+      "mexc": "GST_USDT",
+      "solana": "green-satoshi-token",
+      "bitget": "GSTUSDT_UMCBL"
+    }
+  },
+  {
+    "name": "GMT",
+    "symbol": {
+      "mexc": "GMT_USDT",
+      "solana": "stepn",
+      "bitget": "GMTUSDT_UMCBL"
+    }
+  },
+  {
+    "name": "WIF",
+    "symbol": {
+      "mexc": "WIF_USDT",
+      "solana": "dogwifcoin",
+      "bitget": "WIFUSDT_UMCBL"
+    }
+  },
+  {
+    "name": "POPCAT",
+    "symbol": {
+      "mexc": "POPCAT_USDT",
+      "solana": "popcat",
+      "bitget": "POPCATUSDT_UMCBL"
+    }
+  },
+  {
+    "name": "JUP",
+    "symbol": {
+      "mexc": "JUP_USDT",
+      "solana": "jupiter-exchange-solana",
+      "bitget": "JUPUSDT_UMCBL"
+    }
+  },
+  {
+    "name": "PYTH",
+    "symbol": {
+      "mexc": "PYTH_USDT",
+      "solana": "pyth-network",
+      "bitget": "PYTHUSDT_UMCBL"
+    }
+  },
+  {
+    "name": "JTO",
+    "symbol": {
+      "mexc": "JTO_USDT",
+      "solana": "jito-governance-token",
+      "bitget": "JTOUSDT_UMCBL"
+    }
+  },
+  {
+    "name": "TNSR",
+    "symbol": {
+      "mexc": "TNSR_USDT",
+      "solana": "tensor",
+      "bitget": "TNSRUSDT_UMCBL"
+    }
+  },
+  {
+    "name": "W",
+    "symbol": {
+      "mexc": "W_USDT",
+      "solana": "wormhole",
+      "bitget": "WUSDT_UMCBL"
+    }
+  },
+  {
+    "name": "DRIFT",
+    "symbol": {
+      "mexc": "DRIFT_USDT",
+      "solana": "drift-protocol",
+      "bitget": "DRIFTUSDT_UMCBL"
+    }
+  },
+  {
+    "name": "RENDER",
+    "symbol": {
+      "mexc": "RENDER_USDT",
+      "solana": "render-token",
+      "bitget": "RENDERUSDT_UMCBL"
+    }
+  },
+  {
+    "name": "HNT",
+    "symbol": {
+      "mexc": "HNT_USDT",
+      "solana": "helium",
+      "bitget": "HNTUSDT_UMCBL"
+    }
+  },
+  {
+    "name": "MOBILE",
+    "symbol": {
+      "mexc": "MOBILE_USDT",
+      "solana": "helium-mobile",
+      "bitget": "MOBILEUSDT_UMCBL"
+    }
+  },
+  {
+    "name": "BOME",
+    "symbol": {
+      "mexc": "BOME_USDT",
+      "solana": "book-of-meme",
+      "bitget": "BOMEUSDT_UMCBL"
+    }
+  },
+  {
+    "name": "SLERF",
+    "symbol": {
+      "mexc": "SLERF_USDT",
+      "solana": "slerf",
+      "bitget": "SLERFUSDT_UMCBL"
+    }
+  },
+  {
+    "name": "MEW",
+    "symbol": {
+      "mexc": "MEW_USDT",
+      "solana": "cat-in-a-dogs-world",
+      "bitget": "MEWUSDT_UMCBL"
+    }
+  },
+  {
+    "name": "GOAT",
+    "symbol": {
+      "mexc": "GOAT_USDT",
+      "solana": "goatseus-maximus",
+      "bitget": "GOATUSDT_UMCBL"
+    }
+  },
+  {
+    "name": "PNUT",
+    "symbol": {
+      "mexc": "PNUT_USDT",
+      "solana": "peanut-the-squirrel",
+      "bitget": "PNUTUSDT_UMCBL"
+    }
+  },
+  {
+    "name": "ACT",
+    "symbol": {
+      "mexc": "ACT_USDT",
+      "solana": "act-i-the-ai-prophecy",
+      "bitget": "ACTUSDT_UMCBL"
+    }
+  },
+  {
+    "name": "FARTCOIN",
+    "symbol": {
+      "mexc": "FARTCOIN_USDT",
+      "solana": "fartcoin",
+      "bitget": "FARTCOINUSDT_UMCBL"
+    }
+  },
+  {
+    "name": "AI16Z",
+    "symbol": {
+      "mexc": "AI16Z_USDT",
+      "solana": "ai16z",
+      "bitget": "FARTCOINUSDT_UMCBL"
+    }
+  },
+  {
+    "name": "ZEREBRO",
+    "symbol": {
+      "mexc": "ZEREBRO_USDT",
+      "solana": "zerebro",
+      "bitget": "ZEREBROUSDT_UMCBL"
+    }
+  },
+  {
+    "name": "VIRTUAL",
+    "symbol": {
+      "mexc": "VIRTUAL_USDT",
+      "solana": "virtual-protocol",
+      "bitget": "VIRTUALUSDT_UMCBL"
+    }
+  },
+  {
+    "name": "AIXBT",
+    "symbol": {
+      "mexc": "AIXBT_USDT",
+      "solana": "aixbt-by-virtuals",
+      "bitget": "AIXBTUSDT_UMCBL"
+    }
+  },
+  {
+    "name": "GRIFFAIN",
+    "symbol": {
+      "mexc": "GRIFFAIN_USDT",
+      "solana": "griffain",
+      "bitget": "GRIFFAINUSDT_UMCBL"
+    }
+  },
+  {
+    "name": "FWOG",
+    "symbol": {
+      "mexc": "FWOG_USDT",
+      "solana": "fwog",
+      "bitget": "FWOGUSDT_UMCBL"
+    }
+  },
+  {
+    "name": "CHILLGUY",
+    "symbol": {
+      "mexc": "CHILLGUY_USDT",
+      "solana": "just-a-chill-guy",
+      "bitget": "CHILLGUYUSDT_UMCBL"
+    }
+  },
+  {
+    "name": "PONKE",
+    "symbol": {
+      "mexc": "PONKE_USDT",
+      "solana": "ponke",
+      "bitget": "PONKEUSDT_UMCBL"
+    }
+  },
+  {
+    "name": "TURBO",
+    "symbol": {
+      "mexc": "TURBO_USDT",
+      "solana": "turbo",
+      "bitget": "TURBOUSDT_UMCBL"
+    }
+  },
+  {
+    "name": "MYRO",
+    "symbol": {
+      "mexc": "MYRO_USDT",
+      "solana": "myro",
+      "bitget": "MYROUSDT_UMCBL"
+    }
+  },
+  {
+    "name": "SNEK",
+    "symbol": {
+      "mexc": "SNEK_USDT",
+      "solana": "snek",
+      "bitget": "SNEKUSDT_UMCBL"
+    }
+  },
+  {
+    "name": "AUDIO",
+    "symbol": {
+      "mexc": "AUDIO_USDT",
+      "solana": "audius",
+      "bitget": "AUDIOUSDT_UMCBL"
+    }
+  }
+]
